@@ -1,0 +1,18 @@
+name: ApothicFlightFix
+version: ${version}
+main: com.apothic.flightfix.ApothicFlightFix
+api-version: '1.21'
+description: 修复 Apothic-Attributes 飞行药水与 Essentials 的冲突
+
+authors:
+  - Viking
+
+website: https://github.com/Viking602/ApothicFlightFix
+
+# 软依赖 - 即使没有 Essentials 也能工作
+softdepend:
+  - Essentials
+  - EssentialsX
+
+# 在世界加载后加载
+load: POSTWORLD
